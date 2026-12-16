@@ -1,6 +1,6 @@
 {
   "game": "megamillions",
-  "updated_at": "2026-12-15T09:01:53Z",
+  "updated_at": "2026-12-16T09:01:20Z",
   "matrix": {
     "whites_max": 70,
     "reds_max": 24,
@@ -28241,6 +28241,17 @@
         41
       ],
       "red": 1
+    },
+    {
+      "date": "2026-12-15",
+      "whites": [
+        10,
+        22,
+        24,
+        58,
+        60
+      ],
+      "red": 6
     }
   ]
 }
